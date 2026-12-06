@@ -1,0 +1,20 @@
+{
+  "updated": "2026-12-06T20:18:54Z",
+  "defaultDays": 365,
+  "codes": [
+    {
+      "code": "ABDO-4RC5-VBH7",
+      "name": "Abdo (owner)",
+      "expires": null,
+      "blocked": false,
+      "issued": "2026-12-06"
+    },
+    {
+      "code": "SL-MEVS-5WVT-CES3",
+      "name": "Friend",
+      "expires": "2027-12-06",
+      "blocked": false,
+      "issued": "2026-12-06"
+    }
+  ]
+}
