@@ -1,0 +1,14 @@
+{
+  "versionCode": 6008,
+  "versionName": "20.0.8",
+  "apkUrl": "https://github.com/abdotaha32455/smarters-lite-updates/releases/latest/download/app-arm64-v8a-release.apk",
+  "apkSha256": "6328cc33e1f3c7ec50ac088485c5c0a71c75e8808ee08354bbb8c85b8570c154",
+  "notes": "تحديث 20.0.8 — التطبيق بقى بيدور على التحديث لوحده أول ما يفتح",
+  "force": true,
+  "patch": {
+    "fromVersionCode": 6007,
+    "url": "https://github.com/abdotaha32455/smarters-lite-updates/releases/latest/download/patch-4007-to-4008.bin",
+    "sha256": "fdbffee3927b8040651894eceb1894bc18973b1c38ba08907258d925a763db06",
+    "size": 24609
+  }
+}
